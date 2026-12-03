@@ -1,4 +1,4 @@
-// build.mjs가 만든 파일 — 직접 고치지 않는다 (2026-11-26T22:24:29.032Z)
+// build.mjs가 만든 파일 — 직접 고치지 않는다 (2026-12-03T22:27:56.394Z)
 window.CARDNEWS = [
  {
   "variants": {},
@@ -750,5 +750,180 @@ window.CARDNEWS = [
    "../decks/2026-12-06_narrow-target-faster/out-note/card-06.png"
   ],
   "captions": "# 2026-12-06 · 넓게 말고, 좁게 — 더 빨리 커요 — 플랫폼별 글\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n\"모두를 위한 영상\"이 오히려 덜 본다는 유튜버 이야기예요.\n구독 34만 유튜버 Dan the creator가 자기 채널 조회수 320만 회로 보여준, 좁게 타겟팅하는 법을 정리했어요.\n여러분 다음 영상은, 누구 한 명을 위해 만들 건가요?\n\n#유튜브타겟팅 #유튜브후킹 #유튜브성장\n\n출처: Dan the creator 「You'll Hate This, But It'll Grow Your Channel 10x Faster」\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-07_ypp-threshold-double/2026-12-07_ypp-threshold-double.zip",
+  "id": "2026-12-07_ypp-threshold-double",
+  "date": "2026-12-07",
+  "title": "수익화 기준, 2027년 2월부터 2배로 올라요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "YouTube 공식 블로그",
+   "video": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+  },
+  "facts": "ok",
+  "post": "유튜브 수익화 기준이 2027년 2월부터 두 배로 올라요.\n시청시간 4,000→8,000시간, 쇼츠 조회수 1,000만→2,000만 회로 바뀐다는 유튜브 공식 발표를 정리했어요.\n아직 수익화 전이라면, 지금 어디까지 왔는지 댓글로 알려 주세요.\n\n#유튜브수익화 #유튜브파트너프로그램 #유튜브정책",
+  "cover": "수익화 기준, 2027년 2월부터 ==두 배==로 올라요",
+  "slides": [
+   "../decks/2026-12-07_ypp-threshold-double/out-note/card-01.png",
+   "../decks/2026-12-07_ypp-threshold-double/out-note/card-02.png",
+   "../decks/2026-12-07_ypp-threshold-double/out-note/card-03.png",
+   "../decks/2026-12-07_ypp-threshold-double/out-note/card-04.png",
+   "../decks/2026-12-07_ypp-threshold-double/out-note/card-05.png",
+   "../decks/2026-12-07_ypp-threshold-double/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-07 · 수익화 기준, 2027년 2월부터 2배로 올라요 — 플랫폼별 글\n\n## 인스타그램\n유튜브 수익화 기준이 2027년 2월부터 두 배로 올라요.\n\n유튜브 공식 블로그가 밝힌 변경 내용을 정리했어요.\n\n01 롱폼은 4,000 → 8,000시간\n02 쇼츠는 1,000만 → 2,000만 회\n03 이미 수익화된 채널은 영향 없음\n\n아직 수익화 전이라면, 지금 어디까지 왔는지 댓글로 알려 주세요.\n\n출처: YouTube 공식 블로그 「New Opportunities to Earn and Changes to the YouTube Partner Program」\n\n#유튜브 #유튜브수익화 #유튜브파트너프로그램 #유튜브정책 #유튜브팁 #유튜브뉴스\n\n## 스레드\n유튜브 수익화 기준, 2027년 2월부터 두 배로 올라요.\n롱폼 4,000→8,000시간, 쇼츠 1,000만→2,000만 회. 구독자 1,000명은 그대로고요.\n이미 수익화됐다면 영향 없어요. 아직이라면 지금이 기회예요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n유튜브 수익화 기준이 2027년 2월부터 두 배로 올라요.\n시청시간 4,000→8,000시간, 쇼츠 조회수 1,000만→2,000만 회로 바뀐다는 유튜브 공식 발표를 정리했어요.\n아직 수익화 전이라면, 지금 어디까지 왔는지 댓글로 알려 주세요.\n\n#유튜브수익화 #유튜브파트너프로그램 #유튜브정책\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-08_views-not-money/2026-12-08_views-not-money.zip",
+  "id": "2026-12-08_views-not-money",
+  "date": "2026-12-08",
+  "title": "조회수는 늘었는데, 내 수익은 그대로인 이유",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "PetaPixel",
+   "video": "https://petapixel.com/2026/11/25/youtube-is-suddenly-obsessed-with-views/"
+  },
+  "facts": "ok",
+  "post": "유튜브 조회수가 요즘 이상하게 잘 나온다고 느꼈다면 이유가 있어요.\nPetaPixel이 짚은, 유튜브가 2026년에 조회수 집계 방식을 두 번 바꾼 이야기를 정리했어요.\n여러분 채널도 조회수만 늘고 수익은 그대로였나요?\n\n#유튜브조회수 #유튜브수익 #유튜브알고리즘",
+  "cover": "조회수는 늘었는데, ==내 수익은 그대로==예요",
+  "slides": [
+   "../decks/2026-12-08_views-not-money/out-note/card-01.png",
+   "../decks/2026-12-08_views-not-money/out-note/card-02.png",
+   "../decks/2026-12-08_views-not-money/out-note/card-03.png",
+   "../decks/2026-12-08_views-not-money/out-note/card-04.png",
+   "../decks/2026-12-08_views-not-money/out-note/card-05.png",
+   "../decks/2026-12-08_views-not-money/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-08 · 조회수는 늘었는데, 내 수익은 그대로인 이유 — 플랫폼별 글\n\n## 인스타그램\n요즘 유튜브 조회수가 이상하게 잘 나온다고 느꼈다면 이유가 있어요.\n\nPetaPixel이 짚은, 유튜브가 2026년 조회수 집계 방식을 두 번 바꾼 이야기를 정리했어요.\n\n01 8월, 조회수를 \"일반\"과 \"참여\"로 나눔\n02 11월, TV 동시시청 추정치까지 더함\n03 그래도 수익 배분·수익화 기준은 그대로\n\n여러분 채널도 조회수만 늘고 수익은 그대로였나요?\n\n출처: PetaPixel, Jaron Schneider 「YouTube Is Suddenly Obsessed With Views」\n\n#유튜브 #유튜브조회수 #유튜브수익 #유튜브알고리즘 #유튜브뉴스 #유튜브정책\n\n## 스레드\n유튜브 조회수, 요즘 좀 이상하게 잘 나오지 않았나요.\n8월엔 조회수를 둘로 나누고, 11월엔 TV 동시시청 추정치까지 더했대요.\n근데 수익 배분 기준은 안 바뀌었다고 해요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n유튜브 조회수가 요즘 이상하게 잘 나온다고 느꼈다면 이유가 있어요.\nPetaPixel이 짚은, 유튜브가 2026년에 조회수 집계 방식을 두 번 바꾼 이야기를 정리했어요.\n여러분 채널도 조회수만 늘고 수익은 그대로였나요?\n\n#유튜브조회수 #유튜브수익 #유튜브알고리즘\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-09_signature-series/2026-12-09_signature-series.zip",
+  "id": "2026-12-09_signature-series",
+  "date": "2026-12-09",
+  "title": "조회수는 오르는데, 구독은 안 느는 이유",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "Early Exit",
+   "video": "https://www.youtube.com/watch?v=zqyoKzQ_bY8"
+  },
+  "facts": "ok",
+  "post": "6주 동안 14만 회가 넘게 봤는데 구독자는 323명뿐인 채널이 있어요.\nEarly Exit가 작은 채널 세 곳을 고쳐주면서 찾은, 조회수를 구독으로 바꾸는 법을 정리했어요.\n여러분 채널은 어떤 쪽에 더 가까운가요?\n\n#유튜브구독자 #유튜브성장 #작은채널",
+  "cover": "조회수는 오르는데, ==구독은 안 느는 이유==",
+  "slides": [
+   "../decks/2026-12-09_signature-series/out-note/card-01.png",
+   "../decks/2026-12-09_signature-series/out-note/card-02.png",
+   "../decks/2026-12-09_signature-series/out-note/card-03.png",
+   "../decks/2026-12-09_signature-series/out-note/card-04.png",
+   "../decks/2026-12-09_signature-series/out-note/card-05.png",
+   "../decks/2026-12-09_signature-series/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-09 · 조회수는 오르는데, 구독은 안 느는 이유 — 플랫폼별 글\n\n## 인스타그램\n6주 동안 14만 회 넘게 봤는데 구독자는 323명뿐인 채널이 있어요.\n\nEarly Exit가 작은 채널 세 곳을 고쳐주면서 찾은, 조회수를 구독으로 바꾸는 법을 정리했어요.\n\n01 잘된 영상, 또 만들면 돼요\n02 그림체는 다른 분야서 빌려와도 돼요\n03 시그니처 시리즈가 구독을 만들어요\n\n여러분 채널은 어떤 쪽에 더 가까운가요?\n\n출처: Early Exit 「How I'd Fix Your Small YouTube Channel. Here's What I'd Change」\n\n#유튜브 #유튜브구독자 #유튜브성장 #작은채널 #유튜브알고리즘 #유튜브팁\n\n## 스레드\n조회수는 오르는데 구독자는 안 느는 채널, 이유가 있어요.\n잘된 영상 또 만들기, 다른 분야 틀 빌려오기, 그리고 매주 이어지는 시그니처 시리즈.\n여러분 채널은 어디에 더 가까우세요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n6주 동안 14만 회가 넘게 봤는데 구독자는 323명뿐인 채널이 있어요.\nEarly Exit가 작은 채널 세 곳을 고쳐주면서 찾은, 조회수를 구독으로 바꾸는 법을 정리했어요.\n여러분 채널은 어떤 쪽에 더 가까운가요?\n\n#유튜브구독자 #유튜브성장 #작은채널\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-10_shorts-wrong-audience/2026-12-10_shorts-wrong-audience.zip",
+  "id": "2026-12-10_shorts-wrong-audience",
+  "date": "2026-12-10",
+  "title": "쇼츠로 번 구독자가, 롱폼엔 안 와요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "Debby's Tutorial Academy",
+   "video": "https://www.youtube.com/watch?v=9w7dLOQ5Rxo"
+  },
+  "facts": "ok",
+  "post": "쇼츠로 구독자는 잘 늘었는데, 롱폼만 올리면 조회수가 10~30회에 그치는 채널이 있어요.\nDebby's Tutorial Academy가 짚은, 쇼츠가 롱폼을 깎아먹는 이유와 고치는 법을 정리했어요.\n여러분 채널은 구독자와 조회수가 같이 가고 있나요?\n\n#유튜브쇼츠 #유튜브롱폼 #유튜브구독자",
+  "cover": "쇼츠로 번 구독자가, ==롱폼엔 안 와요==",
+  "slides": [
+   "../decks/2026-12-10_shorts-wrong-audience/out-note/card-01.png",
+   "../decks/2026-12-10_shorts-wrong-audience/out-note/card-02.png",
+   "../decks/2026-12-10_shorts-wrong-audience/out-note/card-03.png",
+   "../decks/2026-12-10_shorts-wrong-audience/out-note/card-04.png",
+   "../decks/2026-12-10_shorts-wrong-audience/out-note/card-05.png",
+   "../decks/2026-12-10_shorts-wrong-audience/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-10 · 쇼츠로 번 구독자가, 롱폼엔 안 와요 — 플랫폼별 글\n\n## 인스타그램\n쇼츠로 구독자는 잘 늘었는데, 롱폼만 올리면 조회수가 10~30회에 그치는 채널이 있어요.\n\nDebby's Tutorial Academy가 짚은, 쇼츠가 롱폼을 깎아먹는 이유와 고치는 법을 정리했어요.\n\n01 구독 5만인데, 조회수는 10\n02 구독자 수보다, 보는 사람 수\n03 쇼츠로, 롱폼에 다리 놓기\n\n여러분 채널은 구독자와 조회수가 같이 가고 있나요?\n\n출처: Debby's Tutorial Academy 「YouTube Shorts Killed My Channel - How I Revived It And Started Going Viral」\n\n#유튜브 #유튜브쇼츠 #유튜브롱폼 #유튜브구독자 #유튜브알고리즘 #유튜브팁\n\n## 스레드\n쇼츠로 구독자는 늘었는데 롱폼 조회수는 10~30회뿐인 채널 있죠.\n쇼츠로 모인 사람들이 롱폼 주제엔 관심 없어서 그래요.\n리믹스로 롱폼을 잘라 쇼츠로 올리고, 관련 동영상으로 걸면 다리가 생겨요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n쇼츠로 구독자는 잘 늘었는데, 롱폼만 올리면 조회수가 10~30회에 그치는 채널이 있어요.\nDebby's Tutorial Academy가 짚은, 쇼츠가 롱폼을 깎아먹는 이유와 고치는 법을 정리했어요.\n여러분 채널은 구독자와 조회수가 같이 가고 있나요?\n\n#유튜브쇼츠 #유튜브롱폼 #유튜브구독자\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-11_two-months-monetized/2026-12-11_two-months-monetized.zip",
+  "id": "2026-12-11_two-months-monetized",
+  "date": "2026-12-11",
+  "title": "4월에 시작해서, 두 달 만에 수익화했어요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "paul talks life",
+   "video": "https://www.youtube.com/watch?v=eFKVF59j4nU"
+  },
+  "facts": "ok",
+  "post": "4월에 구독자 0명으로 시작해서 두 달 만에 수익화된 18살 유튜버 이야기예요.\npaul talks life가 \"처음에 알았으면 좋았을 것\"이라고 꼽은 조언들을 정리했어요.\n여러분은 분석 화면에 얼마나 자주 들어가 보세요?\n\n#유튜브수익화 #유튜브초보 #유튜브조언",
+  "cover": "4월에 시작해서, ==두 달 만에 수익화==했어요",
+  "slides": [
+   "../decks/2026-12-11_two-months-monetized/out-note/card-01.png",
+   "../decks/2026-12-11_two-months-monetized/out-note/card-02.png",
+   "../decks/2026-12-11_two-months-monetized/out-note/card-03.png",
+   "../decks/2026-12-11_two-months-monetized/out-note/card-04.png",
+   "../decks/2026-12-11_two-months-monetized/out-note/card-05.png",
+   "../decks/2026-12-11_two-months-monetized/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-11 · 4월에 시작해서, 두 달 만에 수익화했어요 — 플랫폼별 글\n\n## 인스타그램\n4월에 구독자 0명으로 시작해서 두 달 만에 수익화된 18살 유튜버 이야기예요.\n\npaul talks life가 \"처음에 알았으면 좋았을 것\"이라고 꼽은 조언들을 정리했어요.\n\n01 편집보다, 아이디어가 먼저\n02 매일 올리기는, 번아웃 지름길\n03 분석 화면에, 속지 마세요\n\n여러분은 분석 화면에 얼마나 자주 들어가 보세요?\n\n출처: paul talks life 「I Got Monetized on YouTube in 2 Months at 18. I Wish I Knew This When I Started.」\n\n#유튜브 #유튜브수익화 #유튜브초보 #유튜브조언 #유튜브팁 #유튜브성장\n\n## 스레드\n4월에 구독자 0명, 두 달 만에 수익화된 18살 유튜버 조언이에요.\n편집보다 아이디어, 매일 올리기보다 번아웃 조심, 분석 화면 숫자에 속지 않기.\n여러분은 분석 화면 자주 들어가 보세요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n4월에 구독자 0명으로 시작해서 두 달 만에 수익화된 18살 유튜버 이야기예요.\npaul talks life가 \"처음에 알았으면 좋았을 것\"이라고 꼽은 조언들을 정리했어요.\n여러분은 분석 화면에 얼마나 자주 들어가 보세요?\n\n#유튜브수익화 #유튜브초보 #유튜브조언\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-12_watch-hours-20-days/2026-12-12_watch-hours-20-days.zip",
+  "id": "2026-12-12_watch-hours-20-days",
+  "date": "2026-12-12",
+  "title": "62살에, 시청시간 20일 만에 채웠어요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "I am Jodi Brown",
+   "video": "https://www.youtube.com/watch?v=C8J7FYnE2mw"
+  },
+  "facts": "ok",
+  "post": "15년 전 만든 옛 채널을 이름만 바꿔 쓰다 막혔던 유튜버가 있어요.\nI am Jodi Brown이 옛 영상을 다 지우고 시리즈로 다시 시작해, 시청시간 3,000시간에서 4,000시간까지 나흘 만에 채운 이야기를 정리했어요.\n여러분 채널에도 정리가 필요한 옛 영상이 있나요?\n\n#유튜브시청시간 #유튜브수익화 #유튜브시리즈",
+  "cover": "62살에, ==시청시간 20일 만에 채웠어요==",
+  "slides": [
+   "../decks/2026-12-12_watch-hours-20-days/out-note/card-01.png",
+   "../decks/2026-12-12_watch-hours-20-days/out-note/card-02.png",
+   "../decks/2026-12-12_watch-hours-20-days/out-note/card-03.png",
+   "../decks/2026-12-12_watch-hours-20-days/out-note/card-04.png",
+   "../decks/2026-12-12_watch-hours-20-days/out-note/card-05.png",
+   "../decks/2026-12-12_watch-hours-20-days/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-12 · 62살에, 시청시간 20일 만에 채웠어요 — 플랫폼별 글\n\n## 인스타그램\n15년 전 만든 옛 채널을 이름만 바꿔 쓰다 막혔던 유튜버가 있어요.\n\nI am Jodi Brown이 옛 영상을 다 지우고 시리즈로 다시 시작해, 시청시간을 채운 이야기를 정리했어요.\n\n01 이름 바꾼 옛 채널이, 헷갈렸어요\n02 매주 보러 오게, 시리즈로\n03 터지고 20일 만에 수익화\n\n여러분 채널에도 정리가 필요한 옛 영상이 있나요?\n\n출처: I am Jodi Brown 「I Had the Subscribers, But NOT the Watch Hours. Here's What Worked.」\n\n#유튜브 #유튜브시청시간 #유튜브수익화 #유튜브시리즈 #유튜브알고리즘 #유튜브팁\n\n## 스레드\n15년 전 옛 채널을 이름만 바꿔 쓰다 막혔던 유튜버가, 영상 다 지우고 시리즈로 다시 시작했대요.\n10월 12일 터지고 20일 만에 시청시간 4,000시간을 채워 수익화됐어요.\n꾸준함이 전부는 아니지만, 알고리즘은 꾸준함을 좋아한대요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n15년 전 만든 옛 채널을 이름만 바꿔 쓰다 막혔던 유튜버가 있어요.\nI am Jodi Brown이 옛 영상을 다 지우고 시리즈로 다시 시작해, 시청시간 3,000시간에서 4,000시간까지 나흘 만에 채운 이야기를 정리했어요.\n여러분 채널에도 정리가 필요한 옛 영상이 있나요?\n\n#유튜브시청시간 #유튜브수익화 #유튜브시리즈\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-13_grappling-hook/2026-12-13_grappling-hook.zip",
+  "id": "2026-12-13_grappling-hook",
+  "date": "2026-12-13",
+  "title": "죽은 영상을, 다른 터진 영상에 붙였어요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "humans watch things",
+   "video": "https://www.youtube.com/watch?v=tKu-4N72UXY"
+  },
+  "facts": "ok",
+  "post": "노출이 15만에서 멈춘 영상을, 460만까지 끌어올린 방법이 있어요.\nhumans watch things가 옆 분야에서 터진 영상에 올라타 죽은 영상을 살린 이야기를 정리했어요.\n여러분 채널에도 묻혀 있는 영상이 있나요?\n\n#유튜브노출 #유튜브썸네일 #유튜브알고리즘",
+  "cover": "죽은 영상을, ==다른 터진 영상에 붙였어요==",
+  "slides": [
+   "../decks/2026-12-13_grappling-hook/out-note/card-01.png",
+   "../decks/2026-12-13_grappling-hook/out-note/card-02.png",
+   "../decks/2026-12-13_grappling-hook/out-note/card-03.png",
+   "../decks/2026-12-13_grappling-hook/out-note/card-04.png",
+   "../decks/2026-12-13_grappling-hook/out-note/card-05.png",
+   "../decks/2026-12-13_grappling-hook/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-13 · 죽은 영상을, 다른 터진 영상에 붙였어요 — 플랫폼별 글\n\n## 인스타그램\n노출이 15만에서 멈춘 영상을, 460만까지 끌어올린 방법이 있어요.\n\nhumans watch things가 옆 분야에서 터진 영상에 올라타 죽은 영상을 살린 이야기를 정리했어요.\n\n01 노출 15만에서, 멈췄어요\n02 옆 분야 터진 영상에, 올라타기\n03 노출이, 460만으로\n\n여러분 채널에도 묻혀 있는 영상이 있나요?\n\n출처: humans watch things 「I accidentally figured out how to 10x impressions (on a dead video)」\n\n#유튜브 #유튜브노출 #유튜브썸네일 #유튜브알고리즘 #유튜브팁 #유튜브제목\n\n## 스레드\n노출 15만에서 멈춘 영상, 옆 분야에서 터진 영상에 올라타 460만까지 끌어올렸대요.\n분석 화면 \"콘텐츠 추천\" 탭으로 어떤 영상 뒤에 추천되는지 확인했다고 해요.\n단, 바꾼 제목값을 못 하면 오히려 손해래요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n노출이 15만에서 멈춘 영상을, 460만까지 끌어올린 방법이 있어요.\nhumans watch things가 옆 분야에서 터진 영상에 올라타 죽은 영상을 살린 이야기를 정리했어요.\n여러분 채널에도 묻혀 있는 영상이 있나요?\n\n#유튜브노출 #유튜브썸네일 #유튜브알고리즘\n"
  }
 ];
