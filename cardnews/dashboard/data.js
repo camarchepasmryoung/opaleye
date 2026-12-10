@@ -1,4 +1,4 @@
-// build.mjs가 만든 파일 — 직접 고치지 않는다 (2026-12-03T22:27:56.394Z)
+// build.mjs가 만든 파일 — 직접 고치지 않는다 (2026-12-10T22:29:59.577Z)
 window.CARDNEWS = [
  {
   "variants": {},
@@ -925,5 +925,184 @@ window.CARDNEWS = [
    "../decks/2026-12-13_grappling-hook/out-note/card-06.png"
   ],
   "captions": "# 2026-12-13 · 죽은 영상을, 다른 터진 영상에 붙였어요 — 플랫폼별 글\n\n## 인스타그램\n노출이 15만에서 멈춘 영상을, 460만까지 끌어올린 방법이 있어요.\n\nhumans watch things가 옆 분야에서 터진 영상에 올라타 죽은 영상을 살린 이야기를 정리했어요.\n\n01 노출 15만에서, 멈췄어요\n02 옆 분야 터진 영상에, 올라타기\n03 노출이, 460만으로\n\n여러분 채널에도 묻혀 있는 영상이 있나요?\n\n출처: humans watch things 「I accidentally figured out how to 10x impressions (on a dead video)」\n\n#유튜브 #유튜브노출 #유튜브썸네일 #유튜브알고리즘 #유튜브팁 #유튜브제목\n\n## 스레드\n노출 15만에서 멈춘 영상, 옆 분야에서 터진 영상에 올라타 460만까지 끌어올렸대요.\n분석 화면 \"콘텐츠 추천\" 탭으로 어떤 영상 뒤에 추천되는지 확인했다고 해요.\n단, 바꾼 제목값을 못 하면 오히려 손해래요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n노출이 15만에서 멈춘 영상을, 460만까지 끌어올린 방법이 있어요.\nhumans watch things가 옆 분야에서 터진 영상에 올라타 죽은 영상을 살린 이야기를 정리했어요.\n여러분 채널에도 묻혀 있는 영상이 있나요?\n\n#유튜브노출 #유튜브썸네일 #유튜브알고리즘\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-14_trust-score/2026-12-14_trust-score.zip",
+  "id": "2026-12-14_trust-score",
+  "date": "2026-12-14",
+  "title": "새 채널 조회수 0, \"신뢰 점수\" 때문이래요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "radeo",
+   "video": "https://www.youtube.com/watch?v=jUoywEFYz74"
+  },
+  "facts": "ok",
+  "post": "새 채널 영상이 며칠째 조회수 0이라면, \"신뢰 점수\" 때문일 수도 있어요.\n크리에이터 두 명(radeo·Chris Barrera)이 똑같이 말하는 새 채널 성장법을 정리했어요. 단, 유튜브가 직접 확인한 적은 없는 말이에요.\n여러분 채널도 첫 영상에서 조회수가 안 붙었나요?\n\n#유튜브신규채널 #유튜브알고리즘 #유튜브초보",
+  "cover": "새 채널 조회수 0, ==신뢰 점수== 때문이래요",
+  "slides": [
+   "../decks/2026-12-14_trust-score/out-note/card-01.png",
+   "../decks/2026-12-14_trust-score/out-note/card-02.png",
+   "../decks/2026-12-14_trust-score/out-note/card-03.png",
+   "../decks/2026-12-14_trust-score/out-note/card-04.png",
+   "../decks/2026-12-14_trust-score/out-note/card-05.png",
+   "../decks/2026-12-14_trust-score/out-note/card-06.png",
+   "../decks/2026-12-14_trust-score/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-14 · 새 채널 조회수 0, \"신뢰 점수\" 때문이래요 — 플랫폼별 글\n\n## 인스타그램\n새 채널 영상이 며칠째 조회수 0이라면, \"신뢰 점수\" 때문일 수도 있어요.\n\n크리에이터 두 명(radeo·Chris Barrera)이 똑같이 말하는 새 채널 성장법을 정리했어요. 단, 유튜브가 직접 확인한 적은 없는 말이에요.\n\n01 전화·신원 인증부터\n02 오래 쓴 계정이 유리해요\n03 일주일, 진짜 사람처럼\n04 유튜브는 말한 적 없어요\n\n여러분 채널도 첫 영상에서 조회수가 안 붙었나요? 댓글로 알려 주세요.\n\n출처: radeo 「How to FORCE YouTube to Push Your Videos」 · Chris Barrera 「The NEW Way To Increase YouTube Trust Score」\n\n#유튜브 #유튜브알고리즘 #유튜브신규채널 #유튜브초보 #유튜브팁 #유튜브성장\n\n## 스레드\n새 채널 영상이 며칠째 조회수 0이라면 \"신뢰 점수\" 때문일 수도 있대요.\n전화·신원 인증, 오래 쓴 계정, 일주일 진짜 사람처럼 쓰기 — 두 크리에이터가 독립적으로 같은 걸 말해요.\n단, 유튜브가 공식적으로 확인한 적은 없는 용어예요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n새 채널 영상이 며칠째 조회수 0이라면, \"신뢰 점수\" 때문일 수도 있어요.\n크리에이터 두 명(radeo·Chris Barrera)이 똑같이 말하는 새 채널 성장법을 정리했어요. 단, 유튜브가 직접 확인한 적은 없는 말이에요.\n여러분 채널도 첫 영상에서 조회수가 안 붙었나요?\n\n#유튜브신규채널 #유튜브알고리즘 #유튜브초보\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-15_views-drop-advice/2026-12-15_views-drop-advice.zip",
+  "id": "2026-12-15_views-drop-advice",
+  "date": "2026-12-15",
+  "title": "조회수 뚝 떨어져도, 알고리즘 탓 아니래요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "1of10 Podcast",
+   "video": "https://www.youtube.com/watch?v=FrK7-uft7Rg"
+  },
+  "facts": "ok",
+  "post": "영상 하나 조회수가 떨어졌을 때, 유튜브 직원이 알려준 체크리스트가 있어요.\n1of10 팟캐스트에 나온 유튜브 직원 Rene의 말을 정리했어요. \"영상 하나 나빴다고 다음 영상이 벌 받는 일은 없다\"고 해요.\n여러분은 조회수 떨어지면 제일 먼저 뭘 보시나요?\n\n#유튜브조회수 #유튜브알고리즘 #유튜브애널리틱스",
+  "cover": "조회수 뚝 떨어져도, ==알고리즘 탓== 아니래요",
+  "slides": [
+   "../decks/2026-12-15_views-drop-advice/out-note/card-01.png",
+   "../decks/2026-12-15_views-drop-advice/out-note/card-02.png",
+   "../decks/2026-12-15_views-drop-advice/out-note/card-03.png",
+   "../decks/2026-12-15_views-drop-advice/out-note/card-04.png",
+   "../decks/2026-12-15_views-drop-advice/out-note/card-05.png",
+   "../decks/2026-12-15_views-drop-advice/out-note/card-06.png",
+   "../decks/2026-12-15_views-drop-advice/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-15 · 조회수 뚝 떨어져도, 알고리즘 탓 아니래요 — 플랫폼별 글\n\n## 인스타그램\n영상 하나 조회수가 떨어졌을 때, 유튜브 직원이 알려준 체크리스트가 있어요.\n\n1of10 팟캐스트에 나온 유튜브 직원 Rene의 말을 정리했어요. \"영상 하나 나빴다고 다음 영상이 벌 받는 일은 없다\"고 해요.\n\n01 영상 하나 떨어져도 다음엔 영향 없어요\n02 진짜 반응은 구독 피드에서\n03 먼저 계절 탓인지 봐요\n04 쉬었다 와도 빵 터지면 돼요\n\n여러분은 조회수 떨어지면 제일 먼저 뭘 보시나요?\n\n출처: 1of10 Podcast 「YouTube Employee Explains How To Grow On YouTube in 2027」\n\n#유튜브 #유튜브조회수 #유튜브알고리즘 #유튜브애널리틱스 #유튜브팁 #유튜브성장\n\n## 스레드\n영상 조회수가 떨어졌을 때, 유튜브 직원이 알려준 체크리스트.\n구독 피드에서 진짜 반응 확인, 계절 탓인지 먼저 보기, 영상 하나 나빠도 다음 영상엔 영향 없음.\n쉬었다 복귀해도 빵 터지는 걸로 돌아오면 된대요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n영상 하나 조회수가 떨어졌을 때, 유튜브 직원이 알려준 체크리스트가 있어요.\n1of10 팟캐스트에 나온 유튜브 직원 Rene의 말을 정리했어요. \"영상 하나 나빴다고 다음 영상이 벌 받는 일은 없다\"고 해요.\n여러분은 조회수 떨어지면 제일 먼저 뭘 보시나요?\n\n#유튜브조회수 #유튜브알고리즘 #유튜브애널리틱스\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-16_ai-edit-claude-code/2026-12-16_ai-edit-claude-code.zip",
+  "id": "2026-12-16_ai-edit-claude-code",
+  "date": "2026-12-16",
+  "title": "편집 한 번도 안 했는데, 조회수 84만",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "AI로 돈버는법, 머니알고리즘",
+   "video": "https://www.youtube.com/watch?v=_qPxcitLa4M"
+  },
+  "facts": "ok",
+  "post": "편집 화면을 한 번도 안 만졌는데, 올린 지 13일 만에 조회수 84만이 나왔대요.\nAI(클로드 코드)한테 말로 편집을 시킨 국내 크리에이터의 경험담을 정리했어요. 그런데 84만의 진짜 이유는 편집이 아니었대요.\n여러분은 편집, 기획 중 어디에 시간을 더 쓰시나요?\n\n#유튜브편집 #AI유튜브 #유튜브제작",
+  "cover": "편집 한 번도 안 했는데, 조회수 ==84만==",
+  "slides": [
+   "../decks/2026-12-16_ai-edit-claude-code/out-note/card-01.png",
+   "../decks/2026-12-16_ai-edit-claude-code/out-note/card-02.png",
+   "../decks/2026-12-16_ai-edit-claude-code/out-note/card-03.png",
+   "../decks/2026-12-16_ai-edit-claude-code/out-note/card-04.png",
+   "../decks/2026-12-16_ai-edit-claude-code/out-note/card-05.png",
+   "../decks/2026-12-16_ai-edit-claude-code/out-note/card-06.png"
+  ],
+  "captions": ""
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-17_tiny-channel-breakout/2026-12-17_tiny-channel-breakout.zip",
+  "id": "2026-12-17_tiny-channel-breakout",
+  "date": "2026-12-17",
+  "title": "구독자 1,000명도 안 되는 채널, 조회수가 몇 배씩",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "vidIQ 아웃라이어",
+   "video": "https://www.youtube.com/watch?v=S84nTa3ks5g"
+  },
+  "facts": "ok",
+  "post": "구독자 1,000명도 안 되는 채널인데, 조회수가 평소의 6배, 14배씩 나온 영상들이 있어요.\n\"미국 가게·마을이 사라진다\"는 한 니치에서 동시에 터진 소형 채널 네 곳을 vidIQ로 교차 확인했어요.\n여러분 채널에도, 좁지만 몰입도 높은 주제가 있나요?\n\n#유튜브니치 #유튜브소형채널 #유튜브알고리즘",
+  "cover": "구독자 1,000명도 안 되는 채널, ==조회수가 몇 배씩==",
+  "slides": [
+   "../decks/2026-12-17_tiny-channel-breakout/out-note/card-01.png",
+   "../decks/2026-12-17_tiny-channel-breakout/out-note/card-02.png",
+   "../decks/2026-12-17_tiny-channel-breakout/out-note/card-03.png",
+   "../decks/2026-12-17_tiny-channel-breakout/out-note/card-04.png",
+   "../decks/2026-12-17_tiny-channel-breakout/out-note/card-05.png",
+   "../decks/2026-12-17_tiny-channel-breakout/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-17 · 구독자 1,000명도 안 되는 채널, 조회수가 몇 배씩 — 플랫폼별 글\n\n## 인스타그램\n구독자 1,000명도 안 되는 채널인데, 조회수가 평소의 6배, 14배씩 나온 영상들이 있어요.\n\n\"미국 가게·마을이 사라진다\"는 한 니치에서 동시에 터진 소형 채널 네 곳을 vidIQ로 교차 확인했어요.\n\n01 937명 채널, 6배\n02 1.4천 명 채널, 14배\n03 2천 명 채널, 1.8배\n04 4.2천 명 채널, 8.7배\n\n여러분 채널에도, 좁지만 몰입도 높은 주제가 있나요?\n\n출처: vidIQ 아웃라이어 데이터(\"미국 가게·마을이 사라진다\" 니치 소형 채널들)\n\n#유튜브 #유튜브니치 #유튜브소형채널 #유튜브알고리즘 #유튜브팁 #유튜브성장\n\n## 스레드\n구독자 1,000명도 안 되는 채널인데 조회수가 6배, 14배씩 나온 영상들이 있어요.\n\"미국 가게·마을이 사라진다\"는 좁은 니치에서 소형 채널 네 곳이 비슷한 시기에 나란히 터졌어요.\n구독자 수보다 주제 하나가 중요했던 사례예요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n구독자 1,000명도 안 되는 채널인데, 조회수가 평소의 6배, 14배씩 나온 영상들이 있어요.\n\"미국 가게·마을이 사라진다\"는 한 니치에서 동시에 터진 소형 채널 네 곳을 vidIQ로 교차 확인했어요.\n여러분 채널에도, 좁지만 몰입도 높은 주제가 있나요?\n\n#유튜브니치 #유튜브소형채널 #유튜브알고리즘\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-18_monetization-rejected/2026-12-18_monetization-rejected.zip",
+  "id": "2026-12-18_monetization-rejected",
+  "date": "2026-12-18",
+  "title": "구독 1,000명 넘겨도, 수익창출 거절돼요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "플로",
+   "video": "https://www.youtube.com/watch?v=SGoxfqBWgJA"
+  },
+  "facts": "ok",
+  "post": "구독자 1,000명, 시청시간 4,000시간 다 채우고 신청해도 수익창출이 거절될 수 있어요.\n유튜브 고객센터에 나온 거절 기준 세 가지를 정리했어요.\n여러분은 신청 전에 내 영상 목록을 처음부터 끝까지 점검해 보셨나요?\n\n#유튜브수익화 #유튜브파트너프로그램 #유튜브정책",
+  "cover": "구독 1,000명 넘겨도, ==수익창출 거절==돼요",
+  "slides": [
+   "../decks/2026-12-18_monetization-rejected/out-note/card-01.png",
+   "../decks/2026-12-18_monetization-rejected/out-note/card-02.png",
+   "../decks/2026-12-18_monetization-rejected/out-note/card-03.png",
+   "../decks/2026-12-18_monetization-rejected/out-note/card-04.png",
+   "../decks/2026-12-18_monetization-rejected/out-note/card-05.png",
+   "../decks/2026-12-18_monetization-rejected/out-note/card-06.png",
+   "../decks/2026-12-18_monetization-rejected/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-18 · 구독 1,000명 넘겨도, 수익창출 거절돼요 — 플랫폼별 글\n\n## 인스타그램\n구독자 1,000명, 시청시간 4,000시간 다 채우고 신청해도 수익창출이 거절될 수 있어요.\n\n유튜브 고객센터에 나온 거절 기준 세 가지를 정리했어요.\n\n01 영상 하나 아니라 채널 전체를 봐요\n02 영상끼리 너무 비슷하면 안 돼요\n03 허락 받아도 재사용 정책은 그대로\n04 거절되면 이의신청 먼저\n\n여러분은 신청 전에 내 영상 목록을 처음부터 끝까지 점검해 보셨나요?\n\n출처: 플로 「구독자 1,000명 넘겨도 수익창출 거절되는 유튜브 채널」\n\n#유튜브 #유튜브수익화 #유튜브파트너프로그램 #유튜브정책 #유튜브팁 #유튜브수익창출\n\n## 스레드\n구독 1,000명·시청시간 4,000시간 다 채워도 수익창출이 거절될 수 있어요.\n유튜브는 영상 하나가 아니라 채널 전체를 보고, 영상끼리 너무 비슷하면 안 되고, 허락받아도 재사용 정책은 그대로 적용된대요.\n거절되면 21일 안에 이의신청하거나 한 달 뒤 재신청할 수 있어요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n구독자 1,000명, 시청시간 4,000시간 다 채우고 신청해도 수익창출이 거절될 수 있어요.\n유튜브 고객센터에 나온 거절 기준 세 가지를 정리했어요.\n여러분은 신청 전에 내 영상 목록을 처음부터 끝까지 점검해 보셨나요?\n\n#유튜브수익화 #유튜브파트너프로그램 #유튜브정책\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-19_topic-beats-metrics/2026-12-19_topic-beats-metrics.zip",
+  "id": "2026-12-19_topic-beats-metrics",
+  "date": "2026-12-19",
+  "title": "CTR·시청시간 좋은데도, 조회수가 안 나오는 이유",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "Danny Why",
+   "video": "https://www.youtube.com/watch?v=9ayXSpyxFk8"
+  },
+  "facts": "ok",
+  "post": "클릭률도 좋고 시청시간도 좋은데, 조회수가 안 나온 적 있나요?\n유튜버 Danny Why가 자기 채널에서 발견한 패턴을 정리했어요. 본인 의견이고, 유튜브가 확인한 내용은 아니에요.\n여러분은 CTR·시청시간 좋은데 조회수 안 나온 영상이 있나요?\n\n#유튜브조회수 #유튜브알고리즘 #유튜브클릭률",
+  "cover": "CTR·시청시간 좋은데도, ==조회수가 안 나오는== 이유",
+  "slides": [
+   "../decks/2026-12-19_topic-beats-metrics/out-note/card-01.png",
+   "../decks/2026-12-19_topic-beats-metrics/out-note/card-02.png",
+   "../decks/2026-12-19_topic-beats-metrics/out-note/card-03.png",
+   "../decks/2026-12-19_topic-beats-metrics/out-note/card-04.png",
+   "../decks/2026-12-19_topic-beats-metrics/out-note/card-05.png",
+   "../decks/2026-12-19_topic-beats-metrics/out-note/card-06.png"
+  ],
+  "captions": "# 2026-12-19 · CTR·시청시간 좋은데도, 조회수가 안 나오는 이유 — 플랫폼별 글\n\n## 인스타그램\n클릭률도 좋고 시청시간도 좋은데, 조회수가 안 나온 적 있나요?\n\n유튜버 Danny Why가 자기 채널에서 발견한 패턴을 정리했어요. 본인 의견이고, 유튜브가 확인한 내용은 아니에요.\n\n01 두 영상이 테스트는 똑같이 통과\n02 그런데 관심있는 주제 쪽에 더 보내요\n03 그래서 속도가 무기예요\n\n여러분은 CTR·시청시간 좋은데 조회수 안 나온 영상이 있나요?\n\n출처: Danny Why 「The New Way To Get Monetized Faster on YouTube」\n\n#유튜브 #유튜브조회수 #유튜브알고리즘 #유튜브클릭률 #유튜브팁 #유튜브분석\n\n## 스레드\nCTR·시청시간 좋은데도 조회수가 안 나올 때가 있어요.\nDanny Why는 두 영상이 테스트를 똑같이 통과해도, 요즘 더 관심있는 주제 쪽에 유튜브가 더 많이 보낸다고 봐요.\n그래서 화제인 걸 먼저 다루는 속도가 무기래요. 단, 본인 추론이고 유튜브 공식 확인은 아니에요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n클릭률도 좋고 시청시간도 좋은데, 조회수가 안 나온 적 있나요?\n유튜버 Danny Why가 자기 채널에서 발견한 패턴을 정리했어요. 본인 의견이고, 유튜브가 확인한 내용은 아니에요.\n여러분은 CTR·시청시간 좋은데 조회수 안 나온 영상이 있나요?\n\n#유튜브조회수 #유튜브알고리즘 #유튜브클릭률\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-20_ai-channel-stay-monetized/2026-12-20_ai-channel-stay-monetized.zip",
+  "id": "2026-12-20_ai-channel-stay-monetized",
+  "date": "2026-12-20",
+  "title": "AI로 채널 만들어도, 수익화 안 끊기려면",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "Adam Del Duca",
+   "video": "https://www.youtube.com/watch?v=G-midHLtAlA"
+  },
+  "facts": "ok",
+  "post": "AI로 영상을 만든다고 무조건 수익화가 끊기는 건 아니에요. 다만 조심할 게 몇 가지 있어요.\n유튜브의 2026년 정책 기준으로, AI 채널이 수익화를 잃는 흔한 이유를 정리했어요.\n여러분 채널은 AI 목소리·AI 라벨 관리를 어떻게 하고 계신가요?\n\n#유튜브수익화 #AI유튜브 #유튜브정책",
+  "cover": "AI로 채널 만들어도, ==수익화 안 끊기려면==",
+  "slides": [
+   "../decks/2026-12-20_ai-channel-stay-monetized/out-note/card-01.png",
+   "../decks/2026-12-20_ai-channel-stay-monetized/out-note/card-02.png",
+   "../decks/2026-12-20_ai-channel-stay-monetized/out-note/card-03.png",
+   "../decks/2026-12-20_ai-channel-stay-monetized/out-note/card-04.png",
+   "../decks/2026-12-20_ai-channel-stay-monetized/out-note/card-05.png",
+   "../decks/2026-12-20_ai-channel-stay-monetized/out-note/card-06.png",
+   "../decks/2026-12-20_ai-channel-stay-monetized/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-20 · AI로 채널 만들어도, 수익화 안 끊기려면 — 플랫폼별 글\n\n## 인스타그램\nAI로 영상을 만든다고 무조건 수익화가 끊기는 건 아니에요. 다만 조심할 게 몇 가지 있어요.\n\n유튜브의 2026년 정책 기준으로, AI 채널이 수익화를 잃는 흔한 이유를 정리했어요.\n\n01 AI 목소리가 포화되면 위험해요\n02 민감 분야에서 전문가 행세 금지\n03 AI 흔적 숨기면 더 위험해요\n04 라벨 붙여도 손해 없어요\n\n여러분 채널은 AI 목소리·AI 라벨 관리를 어떻게 하고 계신가요?\n\n출처: Adam Del Duca 「Warning: YouTube Is DEMONETIZING Channels In 2027 That Do THIS」\n\n#유튜브 #유튜브수익화 #AI유튜브 #유튜브정책 #유튜브팁 #페이스리스채널\n\n## 스레드\nAI로 영상을 만든다고 무조건 수익화가 끊기는 건 아니에요.\nAI 목소리가 너무 많이 쓰이면 위험하고, 금융·건강·법률 같은 민감 분야에서 전문가 행세는 안 돼요.\nAI 흔적을 숨기려다 걸리면 더 위험하고, 솔직하게 라벨 붙이면 손해는 없대요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\nAI로 영상을 만든다고 무조건 수익화가 끊기는 건 아니에요. 다만 조심할 게 몇 가지 있어요.\n유튜브의 2026년 정책 기준으로, AI 채널이 수익화를 잃는 흔한 이유를 정리했어요.\n여러분 채널은 AI 목소리·AI 라벨 관리를 어떻게 하고 계신가요?\n\n#유튜브수익화 #AI유튜브 #유튜브정책\n"
  }
 ];
