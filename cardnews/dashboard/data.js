@@ -1,4 +1,4 @@
-// build.mjs가 만든 파일 — 직접 고치지 않는다 (2026-12-10T22:29:59.577Z)
+// build.mjs가 만든 파일 — 직접 고치지 않는다 (2026-12-17T22:24:12.617Z)
 window.CARDNEWS = [
  {
   "variants": {},
@@ -1104,5 +1104,187 @@ window.CARDNEWS = [
    "../decks/2026-12-20_ai-channel-stay-monetized/out-note/card-07.png"
   ],
   "captions": "# 2026-12-20 · AI로 채널 만들어도, 수익화 안 끊기려면 — 플랫폼별 글\n\n## 인스타그램\nAI로 영상을 만든다고 무조건 수익화가 끊기는 건 아니에요. 다만 조심할 게 몇 가지 있어요.\n\n유튜브의 2026년 정책 기준으로, AI 채널이 수익화를 잃는 흔한 이유를 정리했어요.\n\n01 AI 목소리가 포화되면 위험해요\n02 민감 분야에서 전문가 행세 금지\n03 AI 흔적 숨기면 더 위험해요\n04 라벨 붙여도 손해 없어요\n\n여러분 채널은 AI 목소리·AI 라벨 관리를 어떻게 하고 계신가요?\n\n출처: Adam Del Duca 「Warning: YouTube Is DEMONETIZING Channels In 2027 That Do THIS」\n\n#유튜브 #유튜브수익화 #AI유튜브 #유튜브정책 #유튜브팁 #페이스리스채널\n\n## 스레드\nAI로 영상을 만든다고 무조건 수익화가 끊기는 건 아니에요.\nAI 목소리가 너무 많이 쓰이면 위험하고, 금융·건강·법률 같은 민감 분야에서 전문가 행세는 안 돼요.\nAI 흔적을 숨기려다 걸리면 더 위험하고, 솔직하게 라벨 붙이면 손해는 없대요.\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\nAI로 영상을 만든다고 무조건 수익화가 끊기는 건 아니에요. 다만 조심할 게 몇 가지 있어요.\n유튜브의 2026년 정책 기준으로, AI 채널이 수익화를 잃는 흔한 이유를 정리했어요.\n여러분 채널은 AI 목소리·AI 라벨 관리를 어떻게 하고 계신가요?\n\n#유튜브수익화 #AI유튜브 #유튜브정책\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-21_home-feed-title-fix/2026-12-21_home-feed-title-fix.zip",
+  "id": "2026-12-21_home-feed-title-fix",
+  "date": "2026-12-21",
+  "title": "제목 하나 바꿨더니, 구독자 8일 만에 1,000명",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "영상이지",
+   "video": "https://www.youtube.com/watch?v=CrXP3nyI0mI"
+  },
+  "facts": "ok",
+  "post": "영상은 그대로 두고 제목만 바꿨는데, 구독자가 8일 만에 1,000명이 됐대요.\n해외 사례와 국내에서 요즘 터진 작은 채널 영상 25편을 비교해 본 결과를 정리했어요.\n여러분 영상은 홈·추천에서 들어온 조회수가 몇 회인가요?\n\n#유튜브제목 #유튜브알고리즘 #작은채널",
+  "cover": "제목 하나 바꿨더니, ==8일 만에== 구독자 1,000명",
+  "slides": [
+   "../decks/2026-12-21_home-feed-title-fix/out-note/card-01.png",
+   "../decks/2026-12-21_home-feed-title-fix/out-note/card-02.png",
+   "../decks/2026-12-21_home-feed-title-fix/out-note/card-03.png",
+   "../decks/2026-12-21_home-feed-title-fix/out-note/card-04.png",
+   "../decks/2026-12-21_home-feed-title-fix/out-note/card-05.png",
+   "../decks/2026-12-21_home-feed-title-fix/out-note/card-06.png",
+   "../decks/2026-12-21_home-feed-title-fix/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-21 · 제목 하나 바꿨더니, 구독자 8일 만에 1,000명 — 플랫폼별 글\n\n## 인스타그램\n영상은 그대로 두고, 제목만 바꿨는데 구독자가 8일 만에 1,000명이 됐대요.\n\n영국 유튜버 조지 알렉산더의 \"제가 이렇게 했더니\" 전략과, 국내에서 요즘 터진 작은 채널 영상 25편을 비교해 본 결과를 정리했어요.\n\n01 영상은 그대로, 제목만 바꿨더니\n02 한국에서는, 낯선 질문이 셌어요\n03 저희도, 남의 이름을 팔고 있었어요\n04 이틀 뒤, 트래픽 소스로 확인\n\n여러분 영상은 홈·추천에서 들어온 조회수가 몇 회인가요? 댓글로 알려 주세요.\n\n출처: 영상이지 「내 영상이 유튜브 홈에 한 번도 안 뜨는 이유」\n\n#유튜브 #유튜브팁 #작은채널 #유튜브제목 #유튜브알고리즘 #유튜브성장\n\n## 스레드\n제목 하나만 바꿨는데 구독자가 8일 만에 1,000명이 됐대요.\n해외에선 \"제가 이렇게 했더니\"가 먹혔는데, 한국은 \"낯선 질문\" 제목이 더 셌어요.\n여러분 영상은 홈·추천에서 들어온 조회수가 몇 회인가요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n영상은 그대로 두고 제목만 바꿨는데, 구독자가 8일 만에 1,000명이 됐대요.\n해외 사례와 국내에서 요즘 터진 작은 채널 영상 25편을 비교해 본 결과를 정리했어요.\n여러분 영상은 홈·추천에서 들어온 조회수가 몇 회인가요?\n\n#유튜브제목 #유튜브알고리즘 #작은채널\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-22_ai-editing-skill-still/2026-12-22_ai-editing-skill-still.zip",
+  "id": "2026-12-22_ai-editing-skill-still",
+  "date": "2026-12-22",
+  "title": "AI 시대에도, 영상 편집은 배워야 할까",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "비됴클래스",
+   "video": "https://www.youtube.com/watch?v=p8anr7wKXQY"
+  },
+  "facts": "ok",
+  "post": "\"편집 프로그램 배울 필요 없나? AI가 다 해주는데.\" 란 질문에 13년 차 영상 제작자가 낸 답이에요.\n비됴클래스 하준이 말하는 'AI 시대에도 편집을 배워야 하는 이유'를 정리했어요.\n여러분은 영상 편집, AI에게 얼마나 맡기고 계세요?\n\n#영상편집 #AI편집 #유튜브크리에이터",
+  "cover": "편집 프로그램 배울 필요 없나? ==배워야 합니다==",
+  "slides": [
+   "../decks/2026-12-22_ai-editing-skill-still/out-note/card-01.png",
+   "../decks/2026-12-22_ai-editing-skill-still/out-note/card-02.png",
+   "../decks/2026-12-22_ai-editing-skill-still/out-note/card-03.png",
+   "../decks/2026-12-22_ai-editing-skill-still/out-note/card-04.png",
+   "../decks/2026-12-22_ai-editing-skill-still/out-note/card-05.png",
+   "../decks/2026-12-22_ai-editing-skill-still/out-note/card-06.png",
+   "../decks/2026-12-22_ai-editing-skill-still/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-22 · AI 시대에도, 영상 편집은 배워야 할까 — 플랫폼별 글\n\n## 인스타그램\n\"편집 프로그램 배울 필요 없나? AI가 다 해주는데.\" 란 질문에 13년 차 영상 제작자가 낸 답이에요.\n\n비됴클래스 하준이 말하는 'AI 시대에도 편집을 배워야 하는 이유'를 정리했어요.\n\n01 배워야 하나? 네. AI가 다 해주냐? 네\n02 이제는 모두가, 50점을 받아요\n03 개발자도, 안 망했어요\n04 프리미어도, 당장 안 망해요\n\n여러분은 영상 편집, AI에게 얼마나 맡기고 계세요? 댓글로 알려 주세요.\n\n출처: 비됴클래스(하준) 「그럼 이제 영상 편집 배우면 안되나? - 13년차 유튜버&영상제작자의 생각」\n\n#유튜브 #영상편집 #AI편집 #유튜브크리에이터 #프리미어프로 #유튜브팁\n\n## 스레드\n\"편집 프로그램 배울 필요 없나?\"는 질문에 13년 차 영상 제작자는 \"배워야 한다\"고 답해요.\nAI가 다 해주는 시대일수록, 결과물을 다듬는 감각이 있는 사람만 살아남는대요.\n여러분은 편집, AI에게 얼마나 맡기고 계세요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n\"편집 프로그램 배울 필요 없나? AI가 다 해주는데.\" 란 질문에 13년 차 영상 제작자가 낸 답이에요.\n비됴클래스 하준이 말하는 'AI 시대에도 편집을 배워야 하는 이유'를 정리했어요.\n여러분은 영상 편집, AI에게 얼마나 맡기고 계세요?\n\n#영상편집 #AI편집 #유튜브크리에이터\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-23_youtube-home-custom-feed/2026-12-23_youtube-home-custom-feed.zip",
+  "id": "2026-12-23_youtube-home-custom-feed",
+  "date": "2026-12-23",
+  "title": "유튜브 홈 화면, 이제 내 말로 다시 짭니다",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "YouTube 고객센터",
+   "video": "https://support.google.com/youtube/answer/17081258"
+  },
+  "facts": "ok",
+  "post": "유튜브 홈 화면을 내가 적은 문장으로 다시 짤 수 있게 됐대요.\n무료는 3개, 프리미엄은 8개까지 맞춤 피드를 만들 수 있다고 해요.\n여러분이라면 어떤 문장으로 내 피드를 만들고 싶으세요?\n\n#유튜브업데이트 #유튜브홈 #유튜브기능",
+  "cover": "유튜브 홈, 이제 ==내 말로== 다시 짭니다",
+  "slides": [
+   "../decks/2026-12-23_youtube-home-custom-feed/out-note/card-01.png",
+   "../decks/2026-12-23_youtube-home-custom-feed/out-note/card-02.png",
+   "../decks/2026-12-23_youtube-home-custom-feed/out-note/card-03.png",
+   "../decks/2026-12-23_youtube-home-custom-feed/out-note/card-04.png",
+   "../decks/2026-12-23_youtube-home-custom-feed/out-note/card-05.png",
+   "../decks/2026-12-23_youtube-home-custom-feed/out-note/card-06.png",
+   "../decks/2026-12-23_youtube-home-custom-feed/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-23 · 유튜브 홈 화면, 이제 내 말로 다시 짭니다 — 플랫폼별 글\n\n## 인스타그램\n유튜브 홈 화면을 내가 적은 문장으로 다시 짤 수 있게 됐대요.\n\n무료는 3개, 프리미엄은 8개까지 맞춤 피드를 만들 수 있다고 해요.\n\n01 문장 하나로, 내 피드 만들기\n02 무료는 3개, 프리미엄은 8개\n03 30일 안 쓰면, 사라져요\n04 아직은, 미국·영어만\n\n여러분이라면 어떤 문장으로 피드를 만들고 싶으세요? 댓글로 알려 주세요.\n\n출처: YouTube 고객센터 「Create & manage your custom feeds on YouTube Home」\n\n#유튜브 #유튜브업데이트 #유튜브홈 #유튜브기능 #유튜브알고리즘 #유튜브팁\n\n## 스레드\n유튜브 홈 화면, 이제 문장 하나로 내 맞춤 피드를 만들 수 있대요.\n무료는 3개, 프리미엄은 8개까지, 아직은 미국·영어 계정만이지만요.\n여러분이라면 어떤 문장으로 피드를 만들고 싶으세요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n유튜브 홈 화면을 내가 적은 문장으로 다시 짤 수 있게 됐대요.\n무료는 3개, 프리미엄은 8개까지 맞춤 피드를 만들 수 있다고 해요.\n여러분이라면 어떤 문장으로 내 피드를 만들고 싶으세요?\n\n#유튜브업데이트 #유튜브홈 #유튜브기능\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-24_youtube-tv-coview/2026-12-24_youtube-tv-coview.zip",
+  "id": "2026-12-24_youtube-tv-coview",
+  "date": "2026-12-24",
+  "title": "TV로 같이 보면, 조회수가 여러 명으로 잡혀요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "YouTube 고객센터",
+   "video": "https://support.google.com/youtube/answer/2991785"
+  },
+  "facts": "ok",
+  "post": "TV로 같이 보면 조회수가 여러 명으로 잡힌다고 해요.\n2026년 11월부터 바뀐 유튜브 공개 조회수 계산법을 정리했어요.\n여러분 영상도 요즘 조회수가 갑자기 늘었다면, TV 시청 때문일 수 있어요.\n\n#유튜브조회수 #유튜브업데이트 #유튜브정책",
+  "cover": "TV로 같이 보면, ==조회수==가 여러 명으로",
+  "slides": [
+   "../decks/2026-12-24_youtube-tv-coview/out-note/card-01.png",
+   "../decks/2026-12-24_youtube-tv-coview/out-note/card-02.png",
+   "../decks/2026-12-24_youtube-tv-coview/out-note/card-03.png",
+   "../decks/2026-12-24_youtube-tv-coview/out-note/card-04.png",
+   "../decks/2026-12-24_youtube-tv-coview/out-note/card-05.png",
+   "../decks/2026-12-24_youtube-tv-coview/out-note/card-06.png",
+   "../decks/2026-12-24_youtube-tv-coview/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-24 · TV로 같이 보면, 조회수가 여러 명으로 잡혀요 — 플랫폼별 글\n\n## 인스타그램\nTV로 같이 보면 조회수가 여러 명으로 잡힌다고 해요.\n\n2026년 11월부터 바뀐 유튜브 공개 조회수 계산법을 정리했어요.\n\n01 TV 같이 보기도, 조회수로\n02 모바일·PC는, 그대로 1회\n03 내 수익에는, 영향 없어요\n04 고유 시청자 수는, 따로 확인\n\n여러분 영상도 요즘 조회수가 갑자기 늘었다면, TV 시청 때문일 수 있어요.\n\n출처: YouTube 고객센터 「How engagement metrics are counted」\n\n#유튜브 #유튜브조회수 #유튜브업데이트 #유튜브정책 #유튜브알고리즘 #유튜브팁\n\n## 스레드\nTV로 같이 보면 유튜브 공개 조회수가 여러 명으로 잡힌대요.\n모바일·PC는 그대로 1회, 수익 숫자에도 영향 없다고 해요.\n여러분 영상 조회수, 요즘 갑자기 늘지 않았나요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\nTV로 같이 보면 조회수가 여러 명으로 잡힌다고 해요.\n2026년 11월부터 바뀐 유튜브 공개 조회수 계산법을 정리했어요.\n여러분 영상도 요즘 조회수가 갑자기 늘었다면, TV 시청 때문일 수 있어요.\n\n#유튜브조회수 #유튜브업데이트 #유튜브정책\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-25_youtube-ai-music-royalty/2026-12-25_youtube-ai-music-royalty.zip",
+  "id": "2026-12-25_youtube-ai-music-royalty",
+  "date": "2026-12-25",
+  "title": "AI가 다 만든 노래, 수익 배분이 끊겨요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "YouTube 공식 블로그",
+   "video": "https://www.tubefilter.com/newsletter/youtube-is-done-paying-for-ai-slop-music/"
+  },
+  "facts": "ok",
+  "post": "처음부터 끝까지 AI로 만든 노래, 이제 유튜브 구독 수익을 못 받는대요.\n2026년 12월 유튜브가 밝힌 AI 음악 정책 변화를 정리했어요.\n여러분 채널 배경음악, AI로 만든 건가요 사람이 만든 건가요?\n\n#유튜브음악 #AI음악 #유튜브정책",
+  "cover": "AI가 다 만든 노래, ==수익 배분==이 끊겨요",
+  "slides": [
+   "../decks/2026-12-25_youtube-ai-music-royalty/out-note/card-01.png",
+   "../decks/2026-12-25_youtube-ai-music-royalty/out-note/card-02.png",
+   "../decks/2026-12-25_youtube-ai-music-royalty/out-note/card-03.png",
+   "../decks/2026-12-25_youtube-ai-music-royalty/out-note/card-04.png",
+   "../decks/2026-12-25_youtube-ai-music-royalty/out-note/card-05.png",
+   "../decks/2026-12-25_youtube-ai-music-royalty/out-note/card-06.png",
+   "../decks/2026-12-25_youtube-ai-music-royalty/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-25 · AI가 다 만든 노래, 수익 배분이 끊겨요 — 플랫폼별 글\n\n## 인스타그램\n처음부터 끝까지 AI로 만든 노래, 이제 유튜브 구독 수익을 못 받는대요.\n\n2026년 12월 유튜브가 밝힌 AI 음악 정책 변화를 정리했어요.\n\n01 완전 AI 생성 곡만, 빠져요\n02 광고 수익은, 그대로 받을 수 있어요\n03 사람이 거든 곡은, 그대로예요\n04 목소리 복제 탐지도, 추가돼요\n\n여러분 채널 배경음악, AI로 만든 건가요 사람이 만든 건가요? 댓글로 알려 주세요.\n\n출처: YouTube 공식 블로그(Waleed Diab) 「YouTube is done paying for AI slop music」\n\n#유튜브 #유튜브음악 #AI음악 #유튜브정책 #유튜브뮤직 #유튜브업데이트\n\n## 스레드\n처음부터 끝까지 AI로 만든 노래, 이제 유튜브 구독 수익을 못 받는대요.\n광고 수익은 그대로 가능하고, 사람이 거든 곡은 영향 없대요.\n여러분 채널 배경음악은 AI인가요, 사람이 만든 건가요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n처음부터 끝까지 AI로 만든 노래, 이제 유튜브 구독 수익을 못 받는대요.\n2026년 12월 유튜브가 밝힌 AI 음악 정책 변화를 정리했어요.\n여러분 채널 배경음악, AI로 만든 건가요 사람이 만든 건가요?\n\n#유튜브음악 #AI음악 #유튜브정책\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-26_slopaganda-word/2026-12-26_slopaganda-word.zip",
+  "id": "2026-12-26_slopaganda-word",
+  "date": "2026-12-26",
+  "title": "올해의 단어, 슬로파간다가 뽑혔어요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "28층남자",
+   "video": "https://www.youtube.com/watch?v=YEziYgzfkyA"
+  },
+  "facts": "ok",
+  "post": "옥스퍼드 사전이 뽑은 2026년 올해의 단어는 '슬로파간다'래요.\n1년 새 사용이 1,300% 늘었다는 이 단어가 크리에이터에게 뜻하는 걸 정리했어요.\n여러분 채널엔 AI가 못 베끼는 '내 얘기'가 얼마나 들어가 있나요?\n\n#슬로파간다 #유튜브트렌드 #콘텐츠전략",
+  "cover": "올해의 단어, ==슬로파간다==가 뽑혔어요",
+  "slides": [
+   "../decks/2026-12-26_slopaganda-word/out-note/card-01.png",
+   "../decks/2026-12-26_slopaganda-word/out-note/card-02.png",
+   "../decks/2026-12-26_slopaganda-word/out-note/card-03.png",
+   "../decks/2026-12-26_slopaganda-word/out-note/card-04.png",
+   "../decks/2026-12-26_slopaganda-word/out-note/card-05.png",
+   "../decks/2026-12-26_slopaganda-word/out-note/card-06.png",
+   "../decks/2026-12-26_slopaganda-word/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-26 · 올해의 단어, 슬로파간다가 뽑혔어요 — 플랫폼별 글\n\n## 인스타그램\n옥스퍼드 사전이 뽑은 2026년 올해의 단어는 '슬로파간다'래요.\n\n1년 새 사용이 1,300% 늘었다는 이 단어가 크리에이터에게 뜻하는 걸 정리했어요.\n\n01 올해의 단어, 슬로파간다\n02 3년 연속, 디지털 부작용 단어\n03 AI가 못 베끼는, 내 경험\n04 \"뭘 아나\"보다, 어떻게 겪었나\n\n여러분 채널엔 AI가 못 베끼는 '내 얘기'가 얼마나 들어가 있나요? 댓글로 알려 주세요.\n\n출처: 28층남자 「사용량 1,300% 폭증한 신조어 '슬로파간다'가 예고하는 유튜브의 미래」\n\n#유튜브 #슬로파간다 #유튜브트렌드 #콘텐츠전략 #AI콘텐츠 #유튜브크리에이터\n\n## 스레드\n옥스퍼드 올해의 단어는 '슬로파간다', AI가 만든 저품질 선전물이래요.\n1년 새 사용이 1,300% 늘었대요. 결국 사람들은 완벽한 정보보다 사람을 구독한다고 해요.\n여러분 채널엔 AI가 못 베끼는 내 얘기가 얼마나 들어가 있나요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n옥스퍼드 사전이 뽑은 2026년 올해의 단어는 '슬로파간다'래요.\n1년 새 사용이 1,300% 늘었다는 이 단어가 크리에이터에게 뜻하는 걸 정리했어요.\n여러분 채널엔 AI가 못 베끼는 '내 얘기'가 얼마나 들어가 있나요?\n\n#슬로파간다 #유튜브트렌드 #콘텐츠전략\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-27_mix-two-topics/2026-12-27_mix-two-topics.zip",
+  "id": "2026-12-27_mix-two-topics",
+  "date": "2026-12-27",
+  "title": "조회수 6회 채널이, 23만 회 영상을 만들었어요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "AI 머니",
+   "video": "https://www.youtube.com/watch?v=c2PGTiWcSWM"
+  },
+  "facts": "ok",
+  "post": "조회수 6회에서 시작한 채널이, 두 달 반 만에 23만 회 영상을 만들었대요.\n유튜브 추천 책임자의 말과 함께, 이 채널이 쓴 '주제 두 개 섞기' 방법을 정리했어요.\n여러분 분야에서는 요즘 어떤 주제 두 개가 잘 되고 있나요?\n\n#유튜브알고리즘 #유튜브초보 #콘텐츠기획",
+  "cover": "조회수 6회 채널이, ==23만 회== 영상을",
+  "slides": [
+   "../decks/2026-12-27_mix-two-topics/out-note/card-01.png",
+   "../decks/2026-12-27_mix-two-topics/out-note/card-02.png",
+   "../decks/2026-12-27_mix-two-topics/out-note/card-03.png",
+   "../decks/2026-12-27_mix-two-topics/out-note/card-04.png",
+   "../decks/2026-12-27_mix-two-topics/out-note/card-05.png",
+   "../decks/2026-12-27_mix-two-topics/out-note/card-06.png",
+   "../decks/2026-12-27_mix-two-topics/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-27 · 조회수 6회 채널이, 23만 회 영상을 만들었어요 — 플랫폼별 글\n\n## 인스타그램\n조회수 6회에서 시작한 채널이, 두 달 반 만에 23만 회 영상을 만들었대요.\n\n유튜브 추천 책임자의 말과 함께, 이 채널이 쓴 '주제 두 개 섞기' 방법을 정리했어요.\n\n01 구독자 없을 땐, 주제가 전부\n02 잘 되는 주제, 두 개를 섞어요\n03 다들 하는 거랑, 반대로\n04 이 방법도, 과장은 아닌지\n\n여러분 분야에서는 요즘 어떤 주제 두 개가 잘 되고 있나요? 댓글로 알려 주세요.\n\n출처: AI 머니 「구독자 0명에서 시작해 영상 하나로 23만 조회수, '강제 떡상'시킨 해외 유튜버의 기막힌 방법 ㄷㄷ」\n\n#유튜브 #유튜브알고리즘 #유튜브초보 #콘텐츠기획 #유튜브성장 #유튜브팁\n\n## 스레드\n조회수 6회 채널이, 두 달 반 만에 23만 회 영상을 만들었대요.\n방법은 간단해요. 내 분야에서 잘 되는 주제 두 개를 찾아서 섞는 거였대요.\n여러분 분야에서는 요즘 어떤 주제가 유난히 잘 되고 있나요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n조회수 6회에서 시작한 채널이, 두 달 반 만에 23만 회 영상을 만들었대요.\n유튜브 추천 책임자의 말과 함께, 이 채널이 쓴 '주제 두 개 섞기' 방법을 정리했어요.\n여러분 분야에서는 요즘 어떤 주제 두 개가 잘 되고 있나요?\n\n#유튜브알고리즘 #유튜브초보 #콘텐츠기획\n"
  }
 ];
