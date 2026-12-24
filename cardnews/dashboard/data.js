@@ -1,4 +1,4 @@
-// build.mjs가 만든 파일 — 직접 고치지 않는다 (2026-12-17T22:24:12.617Z)
+// build.mjs가 만든 파일 — 직접 고치지 않는다 (2026-12-24T22:26:24.350Z)
 window.CARDNEWS = [
  {
   "variants": {},
@@ -1286,5 +1286,191 @@ window.CARDNEWS = [
    "../decks/2026-12-27_mix-two-topics/out-note/card-07.png"
   ],
   "captions": "# 2026-12-27 · 조회수 6회 채널이, 23만 회 영상을 만들었어요 — 플랫폼별 글\n\n## 인스타그램\n조회수 6회에서 시작한 채널이, 두 달 반 만에 23만 회 영상을 만들었대요.\n\n유튜브 추천 책임자의 말과 함께, 이 채널이 쓴 '주제 두 개 섞기' 방법을 정리했어요.\n\n01 구독자 없을 땐, 주제가 전부\n02 잘 되는 주제, 두 개를 섞어요\n03 다들 하는 거랑, 반대로\n04 이 방법도, 과장은 아닌지\n\n여러분 분야에서는 요즘 어떤 주제 두 개가 잘 되고 있나요? 댓글로 알려 주세요.\n\n출처: AI 머니 「구독자 0명에서 시작해 영상 하나로 23만 조회수, '강제 떡상'시킨 해외 유튜버의 기막힌 방법 ㄷㄷ」\n\n#유튜브 #유튜브알고리즘 #유튜브초보 #콘텐츠기획 #유튜브성장 #유튜브팁\n\n## 스레드\n조회수 6회 채널이, 두 달 반 만에 23만 회 영상을 만들었대요.\n방법은 간단해요. 내 분야에서 잘 되는 주제 두 개를 찾아서 섞는 거였대요.\n여러분 분야에서는 요즘 어떤 주제가 유난히 잘 되고 있나요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n조회수 6회에서 시작한 채널이, 두 달 반 만에 23만 회 영상을 만들었대요.\n유튜브 추천 책임자의 말과 함께, 이 채널이 쓴 '주제 두 개 섞기' 방법을 정리했어요.\n여러분 분야에서는 요즘 어떤 주제 두 개가 잘 되고 있나요?\n\n#유튜브알고리즘 #유튜브초보 #콘텐츠기획\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-28_shorts-repost-reach/2026-12-28_shorts-repost-reach.zip",
+  "id": "2026-12-28_shorts-repost-reach",
+  "date": "2026-12-28",
+  "title": "쇼츠, 퍼오기만 하면 이제 덜 보여줘요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "YouTube 고객센터",
+   "video": "https://support.google.com/youtube/answer/1311392"
+  },
+  "facts": "ok",
+  "post": "남의 영상을 그대로 퍼 올리던 쇼츠, 이제 추천이 줄어들어요.\n유튜브 고객센터 정책과 최근 보도를 바탕으로 뭐가 바뀌었는지 정리했어요.\n여러분 쇼츠엔 내 해설이나 편집이 얼마나 들어가 있나요?\n\n#유튜브쇼츠 #유튜브알고리즘 #쇼츠추천",
+  "cover": "쇼츠, 퍼오기만 하면 ==이제 덜 보여줘요==",
+  "slides": [
+   "../decks/2026-12-28_shorts-repost-reach/out-note/card-01.png",
+   "../decks/2026-12-28_shorts-repost-reach/out-note/card-02.png",
+   "../decks/2026-12-28_shorts-repost-reach/out-note/card-03.png",
+   "../decks/2026-12-28_shorts-repost-reach/out-note/card-04.png",
+   "../decks/2026-12-28_shorts-repost-reach/out-note/card-05.png",
+   "../decks/2026-12-28_shorts-repost-reach/out-note/card-06.png",
+   "../decks/2026-12-28_shorts-repost-reach/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-28 · 쇼츠, 퍼오기만 하면 이제 덜 보여줘요 — 플랫폼별 글\n\n## 인스타그램\n남의 영상을 그대로 퍼 올리던 쇼츠, 이제 추천이 줄어들어요.\n\n2026년 10월부터 바뀐 유튜브 쇼츠 추천 기준과, 유튜브 고객센터의 '재사용된 콘텐츠' 정책을 정리했어요.\n\n01 재업로드면 덜 보여줘요\n02 수익화는 또 다른 얘기\n03 해설·편집을 더하면 괜찮아요\n04 기준 숫자는 아직 없어요\n\n여러분 쇼츠엔 내 해설이나 편집이 얼마나 들어가 있나요?\n\n출처: YouTube 고객센터 「재사용된 콘텐츠」 정책 + 2026-10-01 쇼츠 추천 변경 보도\n\n#유튜브 #유튜브쇼츠 #유튜브알고리즘 #쇼츠추천 #유튜브정책 #유튜브업데이트\n\n## 스레드\n남의 영상 그대로 퍼 올리던 쇼츠, 이제 추천이 줄어들어요.\n재업로드는 덜 보여주고, 해설·편집을 더한 건 괜찮고, 수익화 기준은 또 따로예요.\n내 쇼츠엔 내 해설이 얼마나 들어가 있나요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n남의 영상을 그대로 퍼 올리던 쇼츠, 이제 추천이 줄어들어요.\n유튜브 고객센터 정책과 최근 보도를 바탕으로 뭐가 바뀌었는지 정리했어요.\n여러분 쇼츠엔 내 해설이나 편집이 얼마나 들어가 있나요?\n\n#유튜브쇼츠 #유튜브알고리즘 #쇼츠추천\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-29_started-at-54/2026-12-29_started-at-54.zip",
+  "id": "2026-12-29_started-at-54",
+  "date": "2026-12-29",
+  "title": "217개 영상 올리고, 54살에 깨달은 것들",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "You Tube Made Easy",
+   "video": "https://www.youtube.com/watch?v=KLbl8TjVN-s"
+  },
+  "facts": "ok",
+  "post": "54살에 유튜브를 시작해서 217개 영상을 올린 사람이 있어요.\n그가 수익화까지 가며 배운 것 중 4가지만 추려 정리했어요.\n여러분은 몇 번째 교훈이 제일 와닿나요?\n\n#유튜브시작 #유튜브팁 #유튜브초보",
+  "cover": "217개 영상 올리고, ==54살에 깨달은 것들==",
+  "slides": [
+   "../decks/2026-12-29_started-at-54/out-note/card-01.png",
+   "../decks/2026-12-29_started-at-54/out-note/card-02.png",
+   "../decks/2026-12-29_started-at-54/out-note/card-03.png",
+   "../decks/2026-12-29_started-at-54/out-note/card-04.png",
+   "../decks/2026-12-29_started-at-54/out-note/card-05.png",
+   "../decks/2026-12-29_started-at-54/out-note/card-06.png",
+   "../decks/2026-12-29_started-at-54/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-29 · 217개 영상 올리고, 54살에 깨달은 것들 — 플랫폼별 글\n\n## 인스타그램\n54살에 유튜브를 시작해서 217개 영상을 올린 사람이 있어요.\n\n그가 수익화까지 가며 배운 것 중 4가지만 추려 정리했어요.\n\n01 좋은 아이디어 하나가 셋을 이겨요\n02 내 경험을 더해요\n03 썸네일이 영상의 절반\n04 느린 건 정상이에요\n\n여러분은 몇 번째 교훈이 제일 와닿나요?\n\n출처: JV 「8 Lessons From Posting 217 YouTube Videos (I Started at 54)」\n\n#유튜브 #유튜브팁 #유튜브시작 #유튜브초보 #유튜브성장 #늦은시작\n\n## 스레드\n54살에 유튜브를 시작해서 217개 영상을 올린 사람의 교훈이에요.\n아이디어부터 검증하기, 내 경험 더하기, 썸네일에 공들이기, 느려도 정상이라는 것.\n여러분은 몇 번째가 가장 와닿나요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n54살에 유튜브를 시작해서 217개 영상을 올린 사람이 있어요.\n그가 수익화까지 가며 배운 것 중 4가지만 추려 정리했어요.\n여러분은 몇 번째 교훈이 제일 와닿나요?\n\n#유튜브시작 #유튜브팁 #유튜브초보\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-30_gomong-66eok/2026-12-30_gomong-66eok.zip",
+  "id": "2026-12-30_gomong-66eok",
+  "date": "2026-12-30",
+  "title": "회사 다니며 시작한 유튜브, 조회수 수익만 66억",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "일상스토리",
+   "video": "https://www.youtube.com/watch?v=iMSmGob0chM"
+  },
+  "facts": "ok",
+  "post": "공기업 다니며 밤새 편집하던 유튜버가, 10년 뒤 조회수 수익만 66억을 벌었어요.\n구독자 257만 영화 유튜버 고몽의 사무실 인터뷰를 정리했어요.\n여러분이라면 10년 뒤 어떤 모습이고 싶으세요?\n\n#유튜브수익 #유튜버브이로그 #유튜브성공",
+  "cover": "회사 다니며 시작한 유튜브, ==조회수 수익만 66억==",
+  "slides": [
+   "../decks/2026-12-30_gomong-66eok/out-note/card-01.png",
+   "../decks/2026-12-30_gomong-66eok/out-note/card-02.png",
+   "../decks/2026-12-30_gomong-66eok/out-note/card-03.png",
+   "../decks/2026-12-30_gomong-66eok/out-note/card-04.png",
+   "../decks/2026-12-30_gomong-66eok/out-note/card-05.png",
+   "../decks/2026-12-30_gomong-66eok/out-note/card-06.png",
+   "../decks/2026-12-30_gomong-66eok/out-note/card-07.png",
+   "../decks/2026-12-30_gomong-66eok/out-note/card-08.png"
+  ],
+  "captions": "# 2026-12-30 · 회사 다니며 시작한 유튜브, 조회수 수익만 66억 — 플랫폼별 글\n\n## 인스타그램\n공기업 다니며 밤새 편집하던 유튜버가, 10년 뒤 조회수 수익만 66억을 벌었어요.\n\n구독자 257만 영화 유튜버 고몽의 사무실 인터뷰를 정리했어요.\n\n01 퇴근 후 밤새 편집했어요\n02 조회수 수익만 66억\n03 클릭률을 숫자로 판단해요\n04 AI로 편집시간 8분의 1\n05 번아웃은 그냥 버텼대요\n\n여러분이라면 10년 뒤 어떤 모습이고 싶으세요?\n\n출처: 일상스토리 「대형 유튜버는 얼마 벌까? 회사 다니며 좋아하는 영화 시청하고 유튜브 조회수 수익 66억 번 257만 유튜버 고몽」\n\n#유튜브 #유튜브수익 #유튜버브이로그 #유튜브성공 #영화유튜버 #직장인유튜버\n\n## 스레드\n공기업 다니며 밤새 편집하던 유튜버, 10년 뒤 조회수 수익만 66억.\n퇴근 후 새벽까지 편집하던 날들, 클릭률을 숫자로 보는 습관, 그리고 AI로 줄인 편집 시간까지.\n여러분이라면 10년 뒤 어떤 모습이고 싶으세요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n공기업 다니며 밤새 편집하던 유튜버가, 10년 뒤 조회수 수익만 66억을 벌었어요.\n구독자 257만 영화 유튜버 고몽의 사무실 인터뷰를 정리했어요.\n여러분이라면 10년 뒤 어떤 모습이고 싶으세요?\n\n#유튜브수익 #유튜버브이로그 #유튜브성공\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2026-12-31_youtube-recap-2026/2026-12-31_youtube-recap-2026.zip",
+  "id": "2026-12-31_youtube-recap-2026",
+  "date": "2026-12-31",
+  "title": "유튜브에도, 연말 결산이 생겼어요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "YouTube 공식 블로그",
+   "video": "https://blog.youtube/news-and-events/youtube-recap-2026/"
+  },
+  "facts": "ok",
+  "post": "유튜브에도 '연말 결산' 기능이 생겼어요.\n공식 블로그에 올라온 YouTube Recap 2026 소식을 정리했어요.\n올 한 해, 유튜브에서 어떤 걸 제일 많이 보셨나요?\n\n#유튜브리캡 #연말결산 #유튜브업데이트",
+  "cover": "유튜브에도, ==연말 결산이 생겼어요==",
+  "slides": [
+   "../decks/2026-12-31_youtube-recap-2026/out-note/card-01.png",
+   "../decks/2026-12-31_youtube-recap-2026/out-note/card-02.png",
+   "../decks/2026-12-31_youtube-recap-2026/out-note/card-03.png",
+   "../decks/2026-12-31_youtube-recap-2026/out-note/card-04.png",
+   "../decks/2026-12-31_youtube-recap-2026/out-note/card-05.png",
+   "../decks/2026-12-31_youtube-recap-2026/out-note/card-06.png",
+   "../decks/2026-12-31_youtube-recap-2026/out-note/card-07.png"
+  ],
+  "captions": "# 2026-12-31 · 유튜브에도, 연말 결산이 생겼어요 — 플랫폼별 글\n\n## 인스타그램\n유튜브에도 '연말 결산' 기능이 생겼어요.\n\n공식 블로그에 올라온 YouTube Recap 2026 소식을 정리했어요.\n\n01 최대 13장의 카드\n02 하루 중 언제 봤는지\n03 트리비아로 나를 맞혀봐요\n04 최대 6년치 스크랩북\n\n올 한 해, 유튜브에서 어떤 걸 제일 많이 보셨나요?\n\n출처: YouTube 공식 블로그 \"Your YouTube Recap 2026 is here\"\n\n#유튜브 #유튜브리캡 #연말결산 #유튜브업데이트 #유튜브기능 #연말정리\n\n## 스레드\n유튜브에도 '연말 결산' 기능이 생겼어요.\n최대 13장 카드, 하루 중 언제 봤는지, 트리비아, 최대 6년치 스크랩북까지.\n올 한 해 유튜브에서 뭘 제일 많이 보셨나요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n유튜브에도 '연말 결산' 기능이 생겼어요.\n공식 블로그에 올라온 YouTube Recap 2026 소식을 정리했어요.\n올 한 해, 유튜브에서 어떤 걸 제일 많이 보셨나요?\n\n#유튜브리캡 #연말결산 #유튜브업데이트\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2027-01-01_start-2027-kevin/2027-01-01_start-2027-kevin.zip",
+  "id": "2027-01-01_start-2027-kevin",
+  "date": "2027-01-01",
+  "title": "2027년, 유튜브 진짜 시작하려면",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "Kevin Kolbe",
+   "video": "https://www.youtube.com/watch?v=qMXehvf0NlA"
+  },
+  "facts": "ok",
+  "post": "2027년엔 진짜 시작하고 싶다면, 10년차 유튜버가 던진 질문 두 개부터 보세요.\n장비도, AI도 아니라 '왜'와 '누구를 위해'가 먼저라고 해요.\n여러분은 올해 뭘 시작해보고 싶으세요?\n\n#새해목표 #유튜브시작 #2027년",
+  "cover": "2027년, ==유튜브 진짜 시작하려면==",
+  "slides": [
+   "../decks/2027-01-01_start-2027-kevin/out-note/card-01.png",
+   "../decks/2027-01-01_start-2027-kevin/out-note/card-02.png",
+   "../decks/2027-01-01_start-2027-kevin/out-note/card-03.png",
+   "../decks/2027-01-01_start-2027-kevin/out-note/card-04.png",
+   "../decks/2027-01-01_start-2027-kevin/out-note/card-05.png",
+   "../decks/2027-01-01_start-2027-kevin/out-note/card-06.png",
+   "../decks/2027-01-01_start-2027-kevin/out-note/card-07.png",
+   "../decks/2027-01-01_start-2027-kevin/out-note/card-08.png"
+  ],
+  "captions": "# 2027-01-01 · 2027년, 유튜브 진짜 시작하려면 — 플랫폼별 글\n\n## 인스타그램\n2027년엔 진짜 시작하고 싶다면, 10년차 유튜버가 던진 질문 두 개부터 보세요.\n\n장비도, AI도 아니라 '왜'와 '누구를 위해'가 먼저라고 해요.\n\n01 먼저 두 질문에 답해요\n02 그만 말하고 시작해요\n03 가진 장비로 충분해요\n04 AI가 나를 정의하게 두지 마요\n05 구독자 100명도 이미 앞서요\n\n여러분은 올해 뭘 시작해보고 싶으세요?\n\n출처: Kevin Kolbe 「If you're serious about starting YouTube in 2027, do this」\n\n#유튜브 #새해목표 #유튜브시작 #2027년 #유튜브초보 #새해다짐\n\n## 스레드\n2027년엔 진짜 시작하고 싶다면, 장비나 AI보다 이 질문이 먼저래요.\n왜 만들고 싶은지, 누구를 위해 만드는지.\n여러분은 올해 뭘 시작해보고 싶으세요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n2027년엔 진짜 시작하고 싶다면, 10년차 유튜버가 던진 질문 두 개부터 보세요.\n장비도, AI도 아니라 '왜'와 '누구를 위해'가 먼저라고 해요.\n여러분은 올해 뭘 시작해보고 싶으세요?\n\n#새해목표 #유튜브시작 #2027년\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2027-01-02_shorts-search-strategy/2027-01-02_shorts-search-strategy.zip",
+  "id": "2027-01-02_shorts-search-strategy",
+  "date": "2027-01-02",
+  "title": "쇼츠, 유행 말고 검색으로 터뜨려요",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "TubeBuddy",
+   "video": "https://www.youtube.com/watch?v=S-FR_dDTflI"
+  },
+  "facts": "ok",
+  "post": "쇼츠 조회수의 90%가 쇼츠 피드가 아니라 '검색'에서 왔다는 채널이 있어요.\n유행을 쫓는 대신 검색어로 쇼츠를 만드는 방법을 정리했어요.\n여러분 쇼츠는 어디서 조회수가 제일 많이 오나요?\n\n#유튜브쇼츠 #쇼츠알고리즘 #유튜브SEO",
+  "cover": "쇼츠, 유행 말고 ==검색으로 터뜨려요==",
+  "slides": [
+   "../decks/2027-01-02_shorts-search-strategy/out-note/card-01.png",
+   "../decks/2027-01-02_shorts-search-strategy/out-note/card-02.png",
+   "../decks/2027-01-02_shorts-search-strategy/out-note/card-03.png",
+   "../decks/2027-01-02_shorts-search-strategy/out-note/card-04.png",
+   "../decks/2027-01-02_shorts-search-strategy/out-note/card-05.png",
+   "../decks/2027-01-02_shorts-search-strategy/out-note/card-06.png",
+   "../decks/2027-01-02_shorts-search-strategy/out-note/card-07.png",
+   "../decks/2027-01-02_shorts-search-strategy/out-note/card-08.png"
+  ],
+  "captions": "# 2027-01-02 · 쇼츠, 유행 말고 검색으로 터뜨려요 — 플랫폼별 글\n\n## 인스타그램\n쇼츠 조회수의 90%가 쇼츠 피드가 아니라 '검색'에서 왔다는 채널이 있어요.\n\n유행을 쫓는 대신 검색어로 쇼츠를 만드는 방법을 정리했어요.\n\n01 조회수 90%가 검색에서 와요\n02 아이디어 전에 보는 사람부터\n03 제목은 검색어 그대로\n04 30·60·90일 뒤에 판단해요\n05 그래도 반은 운이에요\n\n여러분 쇼츠는 어디서 조회수가 제일 많이 오나요?\n\n출처: TubeBuddy 「The SEO Algorithm Hack That Helps YouTube Recommend Shorts!!」\n\n#유튜브 #유튜브쇼츠 #쇼츠알고리즘 #유튜브SEO #쇼츠팁 #유튜브성장\n\n## 스레드\n쇼츠 조회수의 90%가 피드가 아니라 '검색'에서 왔다는 채널이 있어요.\n보는 사람부터 정하고, 제목은 검색어 그대로, 판단은 30·60·90일 뒤에.\n여러분 쇼츠는 어디서 조회수가 제일 많이 오나요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n쇼츠 조회수의 90%가 쇼츠 피드가 아니라 '검색'에서 왔다는 채널이 있어요.\n유행을 쫓는 대신 검색어로 쇼츠를 만드는 방법을 정리했어요.\n여러분 쇼츠는 어디서 조회수가 제일 많이 오나요?\n\n#유튜브쇼츠 #쇼츠알고리즘 #유튜브SEO\n"
+ },
+ {
+  "variants": {},
+  "zip": "../decks/2027-01-03_algorithm-reset-5steps/2027-01-03_algorithm-reset-5steps.zip",
+  "id": "2027-01-03_algorithm-reset-5steps",
+  "date": "2027-01-03",
+  "title": "채널이 꼬였을 때, 새 채널 말고 리셋",
+  "status": "초안",
+  "theme": "note",
+  "source": {
+   "channel": "온라인 사장, 온라인에서 월세받기",
+   "video": "https://www.youtube.com/watch?v=LQcRddSProk"
+  },
+  "facts": "ok",
+  "post": "채널이 꼬였다고 새 채널을 팔 필요는 없대요.\n지금 채널 그대로 '알고리즘 리셋'하는 5단계를 정리했어요.\n여러분 채널은 지금 리셋이 필요한 때인가요?\n\n#유튜브알고리즘 #유튜브채널관리 #조회수",
+  "cover": "채널이 꼬였을 때, ==새 채널 말고 리셋==",
+  "slides": [
+   "../decks/2027-01-03_algorithm-reset-5steps/out-note/card-01.png",
+   "../decks/2027-01-03_algorithm-reset-5steps/out-note/card-02.png",
+   "../decks/2027-01-03_algorithm-reset-5steps/out-note/card-03.png",
+   "../decks/2027-01-03_algorithm-reset-5steps/out-note/card-04.png",
+   "../decks/2027-01-03_algorithm-reset-5steps/out-note/card-05.png",
+   "../decks/2027-01-03_algorithm-reset-5steps/out-note/card-06.png",
+   "../decks/2027-01-03_algorithm-reset-5steps/out-note/card-07.png",
+   "../decks/2027-01-03_algorithm-reset-5steps/out-note/card-08.png"
+  ],
+  "captions": "# 2027-01-03 · 채널이 꼬였을 때, 새 채널 말고 리셋 — 플랫폼별 글\n\n## 인스타그램\n채널이 꼬였다고 새 채널을 팔 필요는 없대요.\n\n지금 채널 그대로 '알고리즘 리셋'하는 5단계를 정리했어요.\n\n01 1주일은 올리지 말고 진단만\n02 진짜 시청자부터 찾아요\n03 다음 90일은 그 사람만\n04 채널 설명도 같은 방향\n05 영상 3개로 진짜 리셋\n\n여러분 채널은 지금 리셋이 필요한 때인가요?\n\n출처: 온라인 사장, 온라인에서 월세받기 「대신 '알고리즘 리셋' 시키세요. 조회수 살리는 유튜브 알고리즘 초기화 5단계」\n\n#유튜브 #유튜브알고리즘 #유튜브채널관리 #조회수 #유튜브팁 #채널운영\n\n## 스레드\n채널이 꼬였다고 새 채널을 팔 필요는 없대요.\n1주일 진단, 진짜 시청자 찾기, 90일 집중, 채널 정리, 영상 3개 테스트.\n여러분 채널은 지금 리셋이 필요한 때인가요?\n\n## 유튜브 커뮤니티 (본문 3줄 + 해시태그)\n\n채널이 꼬였다고 새 채널을 팔 필요는 없대요.\n지금 채널 그대로 '알고리즘 리셋'하는 5단계를 정리했어요.\n여러분 채널은 지금 리셋이 필요한 때인가요?\n\n#유튜브알고리즘 #유튜브채널관리 #조회수\n"
  }
 ];
